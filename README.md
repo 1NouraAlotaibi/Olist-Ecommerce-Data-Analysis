@@ -1,5 +1,5 @@
 # Olist-Ecommerce-Data-Analysis
-nd-to-End E-Commerce Data Analysis using PostgreSQL and Power BI
+End-to-End E-Commerce Data Analysis using PostgreSQL and Power BI
 # Olist E-Commerce Sales and Customer Analytics
 
 ## Project Overview
