@@ -9,7 +9,7 @@ This project provides an end-to-end data analysis solution for Olist, the larges
 
 ## Dashboard Preview
 
-![Executive Overview](dashboard_preview.jpg)
+![Executive Overview](dashboard_preview.png)
 
 ---
 
@@ -32,5 +32,5 @@ This project provides an end-to-end data analysis solution for Olist, the larges
 ## Repository Structure
 ```text
 ├── olist_analysis.sql           # Complete PostgreSQL analytical script
-├── dashboard_preview.jpg        # Executive dashboard screenshot
+├── dashboard_preview.png        # Executive dashboard screenshot
 └── README.md                    # Project documentation
